@@ -1,0 +1,31 @@
+Grenada Dunes,MS,000
+Holy Springs Rollers,MS,001
+Tupelo Tappers,MS,002
+Lakeland Tracers,TN,003
+Sardis Wonders,MS,004
+Paris Powder,TN,005
+New Albany Netters,MS,006
+Southhaven Royals,MS,007
+Oxford Chillers,MS,008
+Batesville Dreamers,MS,009
+Germantown Wheelies,TN,010
+Memphis Adrinaline,TN,011
+Collierville Raiders,TN,012
+Hamilton Crunches,AL,013
+Pontotoc Rounders,MS,014
+Decatur Steppers,AL,015
+Birmingham Bulldogs,AL,016
+Middleton Rewards,TN,017
+Bruce Allstars,MS,018
+Senatobia Sliders,MS,019
+Millington Crews,TN,020
+Bartlett Bombers,TN,021
+Red Bay Sharks,AL,022
+Muscle Shoals Rollers,AL,023
+Russelville Blues,AL,024
+Selmer Liberties,TN,025
+Germantown Hoppers,TN,026
+Jackson Rays,MS,027
+Florence Rockets,AL,028
+Abbeville Devils,MS,029
+Guin Nitro,AL,030
